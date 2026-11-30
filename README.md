@@ -93,13 +93,7 @@ Bachelor of Technology — Computer Science & Engineering
 
 ---
 
-## Leadership & Activities
 
-**The Coders Hub (TCH)**
-
-Design Head & Social Media Team Head
-
----
 
 ## Connect With Me
 
@@ -109,9 +103,6 @@ Design Head & Social Media Team Head
   </a>
   <a href="https://www.linkedin.com/in/sudhanshu-yadav-9889-s">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.stoge.in/">
-    <img src="https://img.shields.io/badge/Stoge-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
