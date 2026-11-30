@@ -7,11 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+Real+World+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Products" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sudhanshuyadav767&label=PROFILE+VIEWS&color=2563eb&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Sudhanshuyadav767?label=Followers&style=flat-square&color=2563eb" />
-  <img src="https://img.shields.io/github/stars/Sudhanshuyadav767?label=Stars&style=flat-square&color=2563eb" />
-</p>
+
 
 ---
 
