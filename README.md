@@ -62,27 +62,6 @@ I'm a Final-Year B.Tech Computer Science student and Full Stack Developer passio
 
 ---
 
-
-
-
-
-## GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sudhanshuyadav767&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshuyadav767&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=Sudhanshuyadav767&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sudhanshuyadav767&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
 ## Education
 
 **Bundelkhand University, Jhansi**
