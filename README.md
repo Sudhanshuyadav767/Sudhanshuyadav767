@@ -62,76 +62,9 @@ I'm a Final-Year B.Tech Computer Science student and Full Stack Developer passio
 
 ---
 
-## Featured Projects
 
-### 01. Stoge — Course Comparison Platform
 
-**React.js | Node.js | Express.js | MongoDB**
 
-A platform that helps students discover and compare courses from different EdTech providers.
-
-- Compare courses, pricing, teachers and available offers.
-- Explore educational opportunities across different providers.
-- Integrated frontend with backend REST APIs.
-- Built and deployed a full-stack application.
-
-<p>
-  <a href="https://www.stoge.in/">
-    <img src="https://img.shields.io/badge/Live%20Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
-
-### 02. Skilloriya — Job Portal
-
-**React.js | Django REST Framework | PostgreSQL**
-
-A job portal designed to help freshers explore career opportunities.
-
-- Developed responsive frontend interfaces.
-- Integrated REST APIs for dynamic job-related content.
-- Worked with authentication and database-driven features.
-- Focused on improving the job discovery experience.
-
-### 03. Smart Parking System
-
-**HTML | CSS | JavaScript | React**
-
-- Developed an interactive parking interface.
-- Created responsive layouts.
-- Implemented JavaScript-based interactions.
-- Worked on displaying parking information and availability.
-
-### 04. Pravzo — Admin Dashboard
-
-**Frontend Development | API Integration**
-
-- Developed the admin panel interface.
-- Implemented frontend functionality.
-- Tested website workflows and identified UI issues.
-- Improved usability through testing and fixes.
-
-### 05. CountryDrive — Car Rental Platform
-
-**React.js | Frontend Development**
-
-- Worked on user, vendor and admin interfaces.
-- Implemented new frontend features.
-- Improved responsive UI and mobile experience.
-- Performed testing and UI improvements.
-
----
-
-## Professional Experience
-
-| Organization | Role | Duration |
-|---|---|---|
-| MindManthan Software Solutions | Frontend Developer Intern | 4 Months |
-| ACT-T Connect | Frontend Developer | 3 Months |
-| OurDeal | Frontend Developer Intern | 1 Month |
-
-**Total Experience: 8 Months**
-
----
 
 ## GitHub Analytics
 
